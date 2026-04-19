@@ -52,19 +52,21 @@ p {
   padding: 50px;
 }
 .button-with-icon {
+  padding: 14px 24px;
+  width: fit-content;
+  height: fit-content;
+  border-radius: 8px;
+  gap: 4px;
+  font-weight: 600;
+  line-height: 153%;
+  color: var(--main-color-AbsoluteWhite);
   overflow: hidden;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   border: 1px solid rgba(229, 0, 0, 1);
-  font-family: Manrope;
   letter-spacing: 0px;
   text-align: center;
-  width: 157px;
-  height: 56px;
-  font-size: 18px;
-  font-weight: Bold;
-  border-radius: 8px;
   outline: none;
   user-select: none;
   cursor: pointer;
@@ -78,13 +80,11 @@ p {
     0 5px 10px rgba(0, 0, 0, 0.1),
     0 10px 20px rgba(0, 0, 0, 0.1);
   background: rgba(229, 0, 0, 1);
-  color: rgba(255, 255, 255, 1);
   text-shadow: 0 1px 0 rgba(185, 25, 25, 0.3);
   transition: 150ms all ease-in-out;
 }
 
 .button-with-icon .icon {
-  margin-right: 20px;
   width: 24px;
   height: 24px;
   transition: all 0.5s ease-in-out;
@@ -116,39 +116,21 @@ p {
 
 .like-sounds-add {
   display: flex;
-  width: 188px;
-  height: 56px;
-  justify-content: center;
-  align-items: center;
+  width: fit-content;
+  height: fit-content;
   gap: 10px;
 }
 .like-button {
+  display: flex;
   width: 56px;
   height: 56px;
   border-radius: 8px;
-  border: 1px rgb(8, 8, 8) solid;
-  gap: 10px;
+  border: 1px solid var(--main-color-Black15);
   padding: 14px;
-  background: rgb(0, 0, 0);
+  background: var(--main-color-Black6);
   transition: 150ms all ease-in-out;
-  display: flex;
   justify-content: center;
   align-items: center;
-
-  .like {
-    width: 22.75px;
-    height: 21px;
-  }
-
-  .add {
-    width: 16px;
-    height: 16px;
-  }
-
-  .sounds {
-    width: 22.75px;
-    height: 20.27px;
-  }
 }
 
 .like-button:hover {
@@ -250,10 +232,13 @@ nav {
     width: 100%;
     height: fit-content;
     padding: 0px 120px;
-    align-items: center;
-    font-size: 38px;
-    font-weight: 700;
+    text-align: center;
     z-index: 2;
+
+    p:nth-child(1) {
+      font-weight: 700;
+      font-size: 38px;
+    }
 
     p:nth-child(2) {
       font-weight: 400;
@@ -262,15 +247,9 @@ nav {
   .buttonscontainer2 {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 20px;
     z-index: 2;
-
-    .buttonscontainer1 {
-      display: flex;
-      height: fit-content;
-      width: fit-content;
-      gap: 10px;
-    }
   }
 }
 .container1::before {
@@ -293,11 +272,13 @@ nav {
 
   .subcontainer {
     width: 100%;
+    height: fit-content;
     display: flex;
     flex-direction: column;
     gap: 30px;
 
     .showcontainer {
+      border-radius: 12px;
       display: flex;
       flex-direction: column;
       gap: 40px;
@@ -363,9 +344,15 @@ nav {
               border-bottom: 1px solid var(--main-color-Black15);
               align-items: center;
 
-              p {
-                font-weight: 600;
-                font-size: 30px;
+              .ep-num {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+
+                p {
+                  font-weight: 600;
+                  font-size: 30px;
+                }
               }
               .imagecontainer {
                 display: flex;
@@ -472,6 +459,9 @@ nav {
         color: var(--main-color-AbsoluteWhite);
       }
     }
+    .subcontainer7 {
+      display: none;
+    }
     .castcontainer {
       display: flex;
       flex-direction: column;
@@ -516,11 +506,157 @@ nav {
         }
       }
     }
-    .reviewscontainer {
-    }
   }
   .subcontainer7 {
-    width: 519px;
+    display: flex;
+    flex-direction: column;
+    width: 45.8%;
+    gap: 30px;
+
+    .containers1 {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: fit-content;
+      gap: 14px;
+    }
+
+    .contain {
+      width: 100%;
+      height: fit-content;
+      display: flex;
+      gap: 4px;
+
+      img {
+        height: 24px;
+      }
+    }
+    .small_con {
+      width: 100%;
+      height: fit-content;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 16px;
+      border-radius: 8px;
+      border: 1px solid var(--main-color-Black15);
+      background-color: var(--main-color-Black8);
+      color: var(--main-color-AbsoluteWhite);
+    }
+
+    .releasedyear {
+      font-size: 20px;
+    }
+    .availablelanguges {
+      .languagecontainer {
+        display: flex;
+        width: 100%;
+        height: fit-content;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .small_con {
+        width: fit-content;
+        border-radius: 6px;
+        padding: 8px 14px;
+      }
+    }
+    .rating {
+      .rating_container {
+        display: flex;
+        width: 100%;
+        height: fit-content;
+        gap: 20px;
+
+        .small_con {
+          p {
+            font-size: 20px;
+          }
+          .the_rating {
+            display: flex;
+            gap: 4px;
+            width: fit-content;
+            height: fit-content;
+            align-items: center;
+
+            .starscontainer {
+              width: fit-content;
+              height: fit-content;
+              display: flex;
+              gap: 2px;
+            }
+            p {
+              color: var(--main-color-AbsoluteWhite);
+            }
+          }
+        }
+      }
+    }
+    .Gernes {
+      .gernescontainer {
+        display: flex;
+        gap: 10px;
+        height: fit-content;
+        width: 100%;
+        flex-wrap: wrap;
+      }
+      .small_con {
+        width: fit-content;
+        padding: 8px 14px;
+        font-size: 16px;
+      }
+    }
+    .director {
+      .small_con {
+        flex-direction: row;
+        padding: 14px;
+        gap: 10px;
+        align-items: center;
+
+        img {
+          height: 60px;
+          border-radius: 8px;
+          object-fit: cover;
+        }
+        .textcontainer {
+          width: 100%;
+          height: fit-content;
+
+          p:nth-child(1) {
+            color: var(--main-color-AbsoluteWhite);
+          }
+          p:nth-child(2) {
+            font-size: 16px;
+          }
+        }
+      }
+    }
+    .music {
+      .small_con {
+        flex-direction: row;
+        padding: 14px;
+        gap: 10px;
+        align-items: center;
+
+        img {
+          height: 60px;
+          border-radius: 8px;
+          object-fit: cover;
+        }
+        .textcontainer {
+          width: 100%;
+          height: fit-content;
+
+          p:nth-child(1) {
+            color: var(--main-color-AbsoluteWhite);
+          }
+          p:nth-child(2) {
+            font-size: 16px;
+          }
+        }
+      }
+    }
   }
 }
 .container3 {
@@ -617,6 +753,34 @@ nav {
   z-index: -1;
 }
 @media (max-width: 1440px) {
+  .heading {
+    font-size: 20px;
+  }
+  .text1 {
+    font-size: 16px;
+  }
+  .containers {
+    border-radius: 10px;
+    padding: 40px;
+  }
+  .button-with-icon {
+    padding: 14px 20px;
+  }
+
+  .like-sounds-add {
+    gap: 8px;
+  }
+  .like-button {
+    width: 48px;
+    height: 48px;
+    padding: 12px;
+
+    img {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
   nav {
     left: 1px;
     height: fit-content;
@@ -644,6 +808,244 @@ nav {
 
       img {
         height: 24px;
+      }
+    }
+  }
+  .container1 {
+    margin-top: 40px;
+    margin-bottom: 80px;
+    width: 88.89%;
+    height: 709px;
+    padding: 40px 40px 16px 40px;
+    gap: 42px;
+
+    .textcontainer {
+      gap: 2px;
+      padding: 0px 100px;
+
+      p:nth-child(1) {
+        font-size: 30px;
+      }
+
+      p:nth-child(2) {
+        font-weight: 400;
+      }
+    }
+  }
+  .container2 {
+    width: 88.89%;
+
+    .subcontainer {
+      gap: 20px;
+
+      .showcontainer {
+        gap: 30px;
+        padding: 30px;
+
+        .subcontainer1 {
+          gap: 16px;
+
+          .seasoncontainer {
+            padding: 20px 40px;
+            border-radius: 10px;
+            gap: 24px;
+
+            .textcontainer1 {
+              gap: 8px;
+            }
+            button {
+              padding: 12px;
+
+              img {
+                height: 20px;
+              }
+            }
+          }
+          .seasoncontainer:nth-child(2) {
+            .subcontainer2 {
+              .episodecontainer {
+                padding-top: 30px;
+                padding-bottom: 40px;
+                gap: 18px;
+
+                .ep-num {
+                  gap: 18px;
+
+                  p {
+                    font-size: 24px;
+                  }
+                }
+                .imagecontainer {
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  width: 172px;
+                  height: fit-content;
+                  border: 1px solid var(--main-color-Black15);
+                  border-radius: 12px;
+                  padding: 34px 72px;
+                  background-image: url("../images/Stranger\ things\ wide\ photo.png");
+                  background-position: center;
+                  background-size: cover;
+                  position: relative;
+
+                  button {
+                    width: 50px;
+                    height: 50px;
+                    position: relative;
+                    border: none;
+                    z-index: 2;
+                    background: none;
+                    cursor: pointer;
+                  }
+                }
+                .subcontainer3 {
+                  gap: 10px;
+
+                  .ep_title_container {
+                    p {
+                      font-size: 18px;
+                    }
+                    .timecontainer {
+                      width: 87px;
+                      padding: 6px;
+                      border-radius: 6px;
+                      font-size: 14px;
+
+                      img {
+                        height: 20px;
+                      }
+                    }
+                  }
+
+                  p {
+                    font-size: 16px;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+      .textcontainer2 {
+        gap: 10px;
+      }
+      .castcontainer {
+        gap: 20px;
+
+        .subcontainer4 {
+          .buttonscontainer3 {
+            gap: 8px;
+
+            button {
+              padding: 12px;
+
+              img {
+                height: 20px;
+              }
+            }
+          }
+        }
+        .imagecontainer {
+          gap: 10px;
+
+          img {
+            height: 89px;
+            width: calc((100% - (10px * 7)) / 8);
+            border-radius: 10px;
+          }
+        }
+      }
+    }
+    .subcontainer7 {
+      width: 45.8%;
+      gap: 24px;
+
+      .containers1 {
+        gap: 10px;
+      }
+      .contain {
+        gap: 2px;
+
+        img {
+          height: 20px;
+        }
+      }
+      .small_con {
+        padding: 14px;
+        font-size: 14px;
+      }
+      .releasedyear {
+        font-size: 16px;
+      }
+      .availablelanguges {
+        .small_con {
+          padding: 6px 12px;
+        }
+      }
+      .rating {
+        .rating_container {
+          gap: 16px;
+
+          .small_con {
+            p {
+              font-size: 16px;
+            }
+            .the_rating {
+              gap: 2px;
+
+              .starscontainer {
+                gap: 2px;
+
+                img {
+                  height: 18px;
+                }
+              }
+              p {
+                font-size: 14px;
+              }
+            }
+          }
+        }
+      }
+      .Gernes {
+        .small_con {
+          padding: 6px 12px;
+          font-size: 13.5px;
+        }
+      }
+      .director {
+        .small_con {
+          padding: 12px;
+          gap: 8px;
+
+          img {
+            height: 50px;
+            border-radius: 6px;
+          }
+          .textcontainer {
+            p:nth-child(2) {
+              font-size: 14px;
+            }
+          }
+        }
+      }
+      .music {
+        .small_con {
+          padding: 12px;
+          gap: 8px;
+
+          img {
+            height: 50px;
+            border-radius: 6px;
+            object-fit: cover;
+          }
+          .textcontainer {
+            p:nth-child(2) {
+              font-size: 14px;
+            }
+          }
+        }
       }
     }
   }
@@ -676,6 +1078,15 @@ nav {
   }
 }
 @media (max-width: 721px) {
+  .heading {
+    font-size: 18px;
+  }
+  .containers {
+    padding: 24px;
+  }
+  .button-with-icon {
+    width: 100%;
+  }
   nav {
     padding: 24px 40px;
 
@@ -684,6 +1095,153 @@ nav {
     }
     .buttonscontainer1 {
       gap: 12px;
+    }
+  }
+  .container1 {
+    margin-bottom: 60px;
+    width: 91.8%;
+    height: 468px;
+    padding: 24px 24px 16px 24px;
+    gap: 20px;
+
+    .textcontainer {
+      padding: 0px;
+
+      p:nth-child(1) {
+        font-size: 24px;
+      }
+      p:nth-child(2) {
+        display: none;
+      }
+    }
+    .buttonscontainer2 {
+      flex-direction: column;
+    }
+  }
+  .container2 {
+    .subcontainer {
+      gap: 20px;
+
+      .showcontainer {
+        gap: 20px;
+        padding: 24px;
+
+        .subcontainer1 {
+          .seasoncontainer {
+            padding: 16px 20px;
+            gap: 20px;
+
+            .textcontainer1 {
+              gap: 6px;
+            }
+          }
+          .seasoncontainer:nth-child(2) {
+            .subcontainer2 {
+              display: flex;
+              flex-direction: column;
+              gap: 20px;
+
+              .episodecontainer {
+                border: none;
+                padding: 20px;
+                background-color: var(--main-color-Black8);
+                flex-direction: column;
+
+                .ep-num {
+                  flex-direction: row-reverse;
+                }
+
+                .imagecontainer {
+                  width: 100%;
+                  button {
+                    width: 50px;
+                    height: 50px;
+                    position: relative;
+                    border: none;
+                    z-index: 2;
+                    background: none;
+                    cursor: pointer;
+                  }
+                }
+                .subcontainer3 {
+                  gap: 10px;
+
+                  .ep_title_container {
+                    flex-direction: column-reverse;
+                    align-items: start;
+                    gap: 10px;
+
+                    p {
+                      display: block;
+                      font-size: 16px;
+                    }
+                    .timecontainer {
+                      width: fit-content;
+                      font-size: 12px;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+      .textcontainer2 {
+        gap: 8px;
+      }
+      .subcontainer7 {
+        display: flex;
+        width: 100%;
+        gap: 20px;
+
+        .small_con {
+          gap: 2px;
+          padding: 12px;
+        }
+        .availablelanguges {
+          .small_con {
+            padding: 6px 12px;
+          }
+        }
+        .rating {
+          .rating_container {
+            .small_con {
+              p {
+                font-size: 14px;
+              }
+              .the_rating {
+                .starscontainer {
+                  gap: 1px;
+                }
+              }
+            }
+          }
+        }
+        .director {
+          .small_con {
+            padding: 10px;
+          }
+        }
+        .music {
+          .small_con {
+            padding: 10px;
+          }
+        }
+      }
+      .castcontainer {
+        gap: 16px;
+
+        .imagecontainer {
+          img {
+            height: 75px;
+            width: calc((100% - (10px * 7)) / 8);
+            border-radius: 8px;
+          }
+        }
+      }
+    }
+    .subcontainer7 {
+      display: none;
     }
   }
   .container3 {
@@ -721,6 +1279,55 @@ nav {
     }
     .menubutton {
       display: flex;
+    }
+  }
+  .container2 {
+    .subcontainer {
+      .showcontainer {
+        .subcontainer1 {
+          .seasoncontainer:nth-child(2) {
+            .subcontainer2 {
+              .episodecontainer {
+                .subcontainer3 {
+                  .ep_title_container {
+                    p {
+                      display: block;
+                      font-size: 16px;
+                    }
+                  }
+                  p:nth-child(2) {
+                    display: none;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+      .castcontainer {
+        .imagecontainer {
+          img {
+            height: 75px;
+            width: calc((100% - (10px * 3)) / 4);
+            border-radius: 8px;
+          }
+          img:nth-child(5) {
+            display: none;
+          }
+          img:nth-child(6) {
+            display: none;
+          }
+          img:nth-child(7) {
+            display: none;
+          }
+          img:nth-child(8) {
+            display: none;
+          }
+        }
+      }
+    }
+    .subcontainer7 {
+      display: none;
     }
   }
   .container3 {
