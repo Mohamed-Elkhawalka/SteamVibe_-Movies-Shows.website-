@@ -1,0 +1,1506 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="../styles/style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <nav class="navbar m-0">
+      <div class="container-fluid">
+        <div
+          class="offcanvas offcanvas-end"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+              StreamVibe
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="./movies_shows.html"
+                  >Movies & Shows</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./support.html">Support</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./subscriptions.html"
+                  >Subscriptions</a
+                >
+              </li>
+            </ul>
+            <form class="d-flex mt-3" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <nav class="movie_shows-nav">
+      <img src="../images/Logo.png" class="nav-logo" alt="Logo" />
+      <div class="nav-links">
+        <button
+          class="nav-link text1"
+          onclick="window.location.href = '../index.html'"
+        >
+          Home
+        </button>
+        <button
+          class="nav-link-active text1"
+          onclick="window.location.href = './movies_shows.html'"
+        >
+          Movies & Shows
+        </button>
+        <button
+          class="nav-link text1"
+          onclick="window.location.href = './support.html'"
+        >
+          Support
+        </button>
+        <button
+          class="nav-link text1"
+          onclick="window.location.href = './subscriptions.html'"
+        >
+          Subscriptions
+        </button>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-icon-btn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-search"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"
+            />
+          </svg>
+        </button>
+        <button class="nav-icon-btn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-bell"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2M8 1.918l-.797.161A4 4 0 0 0 4 6c0 .628-.134 2.197-.459 3.742-.16.767-.376 1.566-.663 2.258h10.244c-.287-.692-.502-1.49-.663-2.258C12.134 8.197 12 6.628 12 6a4 4 0 0 0-3.203-3.92zM14.22 12c.223.447.481.801.78 1H1c.299-.199.557-.553.78-1C2.68 10.2 3 6.88 3 6c0-2.42 1.72-4.44 4.005-4.901a1 1 0 1 1 1.99 0A5 5 0 0 1 13 6c0 .88.32 4.2 1.22 6"
+            />
+          </svg>
+        </button>
+      </div>
+      <button
+          class="navbar-toggler menubtn"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation"
+        >
+          <img src="../images/mobile-search-icon.svg" alt="mobile-icon" />
+        </button>
+    </nav>
+    <div class="movie-hero">
+      <div class="movie-hero-content">
+        <div class="movie-hero-text">
+          <p class="heading movie-title">Avengers : Endgame</p>
+          <p class="text1 movie-description">
+            With the help of remaining allies, the Avengers must assemble once
+            more in order to undo Thanos's actions and undo the chaos to the
+            universe, no matter what consequences may be in store, and no matter
+            who they face... Avenge the fallen.
+          </p>
+        </div>
+        <div class="movie-hero-actions">
+          <button class="play_btn text1">
+            <svg
+              class="icon"
+              id="Play"
+              viewBox="0 0 48 48"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                class="color000000 svgShape"
+                fill="#ffffff"
+                d="M12 39c-.549 0-1.095-.15-1.578-.447A3.008 3.008 0 0 1 9 36V12c0-1.041.54-2.007 1.422-2.553a3.014 3.014 0 0 1 2.919-.132l24 12a3.003 3.003 0 0 1 0 5.37l-24 12c-.42.21-.885.315-1.341.315z"
+              ></path>
+            </svg>
+            <span class="text1">Play Now</span>
+          </button>
+          <div class="like-sounds-add">
+            <button class="like-button">
+              <img src="../images/plus_icon2.png" class="add" />
+            </button>
+            <button class="like-button">
+              <img src="../images/like_icon.png" class="like" />
+            </button>
+            <button class="like-button">
+              <img src="../images/sound_icon.png" class="sounds" />
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="movie-slider">
+        <button class="slider_btn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-arrow-left"
+            viewBox="0 0 16 16"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8"
+            />
+          </svg>
+        </button>
+        <div class="slider-indicator">
+          <div class="slider-indicator-active"></div>
+          <div class="slider-indicator"></div>
+          <div class="slider-indicator"></div>
+          <div class="slider-indicator"></div>
+        </div>
+        <button class="slider_btn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-arrow-right"
+            viewBox="0 0 16 16"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="media">
+      <div class="media-type"><p class="text1 media-title">Movies</p></div>
+      <div class="media-cards">
+        <div class="switch">
+          <button class="working_btn movies_btn">Movies</button>
+          <button class="wainting_btn shows_btn">Shows</button>
+        </div>
+        <div class="cards-section">
+          <div class="section-header">
+            <p class="heading section-title">Our Genres</p>
+            <div class="slider">
+              <button class="slider-btn">
+                <img src="../images/left arrow icon.png" alt="" />
+              </button>
+              <div class="slider-indicators">
+                <div class="slider-indicator-active"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+              </div>
+              <button class="slider-btn">
+                <img src="../images/right arrow icon.png" alt="" />
+              </button>
+            </div>
+          </div>
+          <div class="section-cards">
+            <div class="category-card">
+              <div class="category-card-imgs">
+                <img src="../images/Punch.png" alt="" />
+                <img src="../images/balck panther.png" alt="" />
+                <img src="../images/the Batman.png" alt="" />
+                <img src="../images/Expendables 2.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <p class="text1 category-card-title text_size1">Action</p>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="category-card">
+              <div class="category-card-imgs">
+                <img src="../images/ARCHER.png" alt="" />
+                <img src="../images/Jungle Cruise.png" alt="" />
+                <img src="../images/Jack the giant slayer.png" alt="" />
+                <img src="../images/The Golden Compass.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <p class="text1 category-card-title text_size1">Adventure</p>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="category-card">
+              <div class="category-card-imgs">
+                <img src="../images/Good Newwz.png" alt="" />
+                <img src="../images/Central Intelligence.png" alt="" />
+                <img src="../images/Bhool Bhulaiyaa.png" alt="" />
+                <img src="../images/Udanchhoo.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <p class="text1 category-card-title text_size1">Comedy</p>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="category-card">
+              <div class="category-card-imgs">
+                <img src="../images/Family Drama.png" alt="" />
+                <img src="../images/Joker.png" alt="" />
+                <img src="../images/painkillers.png" alt="" />
+                <img src="../images/BHOLAA.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <p class="text1 category-card-title text_size1">Drama</p>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="category-card">
+              <div class="category-card-imgs">
+                <img src="../images/US.png" alt="" />
+                <img src="../images/scream.png" alt="" />
+                <img src="../images/The FleshEater.png" alt="" />
+                <img src="../images/The Human Centipdede.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <p class="text1 category-card-title text_size1">Horror</p>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cards-section">
+          <div class="section-header">
+            <p class="heading section-title">Popular Top 10 In Genres</p>
+            <div class="slider">
+              <button class="slider-btn">
+                <img src="../images/left arrow icon.png" alt="" />
+              </button>
+              <div class="slider-indicators">
+                <div class="slider-indicator-active"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+              </div>
+              <button class="slider-btn">
+                <img src="../images/right arrow icon.png" alt="" />
+              </button>
+            </div>
+          </div>
+          <div class="section-cards">
+            <div class="card1 category-card">
+              <div class="category-card-imgs">
+                <img src="../images/freedom.png" alt="" />
+                <img src="../images/Baieti rai.png" alt="" />
+                <img src="../images/gunman.png" alt="" />
+                <img src="../images/iron man 3.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <div class="cardtitle">
+                  <p class="text1 Top-10">Top 10 In</p>
+                  <p class="text1 category-card-title">Action</p>
+                </div>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="card1 category-card">
+              <div class="category-card-imgs">
+                <img src="../images/ARCHER.png" alt="" />
+                <img src="../images/Jungle Cruise.png" alt="" />
+                <img src="../images/immortals.png" alt="" />
+                <img src="../images/movie.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <div class="cardtitle">
+                  <p class="text1 Top-10">Top 10 In</p>
+                  <p class="text1 category-card-title">Adventure</p>
+                </div>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="card1 category-card">
+              <div class="category-card-imgs">
+                <img src="../images/Central Intelligence.png" alt="" />
+                <img src="../images/Pagal pant.png" alt="" />
+                <img src="../images/Nanu jaanu.png" alt="" />
+                <img src="../images/Brides maids.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <div class="cardtitle">
+                  <p class="text1 Top-10">Top 10 In</p>
+                  <p class="text1 category-card-title">Comedy</p>
+                </div>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="card1 category-card">
+              <div class="category-card-imgs">
+                <img src="../images/the dark society.png" alt="" />
+                <img src="../images/Moonlight2.png" alt="" />
+                <img src="../images/the hole.png" alt="" />
+                <img src="../images/tenet.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <div class="cardtitle">
+                  <p class="text1 Top-10">Top 10 In</p>
+                  <p class="text1 category-card-title">Drama</p>
+                </div>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cards-section">
+          <div class="section-header">
+            <p class="heading section-title">Trending Now</p>
+            <div class="slider">
+              <button class="slider-btn">
+                <img src="../images/left arrow icon.png" alt="" />
+              </button>
+              <div class="slider-indicators">
+                <div class="slider-indicator-active"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+              </div>
+              <button class="slider-btn">
+                <img src="../images/right arrow icon.png" alt="" />
+              </button>
+            </div>
+          </div>
+          <div class="section-cards gap1">
+            <div class="category-card card2 card2-5">
+              <img class="movie_img" src="../images/Morbius.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  1h 30min
+                </p>
+                <p class="view text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-eye-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M10.5 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+                    <path
+                      d="M0 8s3-5.5 8-5.5S16 8 16 8s-3 5.5-8 5.5S0 8 0 8m8 3.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7"
+                    />
+                  </svg>
+                  2K
+                </p>
+              </div>
+            </div>
+            <div class="category-card card2 card2-5">
+              <img class="movie_img" src="../images/Bhaijan.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  1h 57min
+                </p>
+                <p class="view text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-eye-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M10.5 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+                    <path
+                      d="M0 8s3-5.5 8-5.5S16 8 16 8s-3 5.5-8 5.5S0 8 0 8m8 3.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7"
+                    />
+                  </svg>
+                  1.5K
+                </p>
+              </div>
+            </div>
+            <div class="category-card card2 card2-5">
+              <img class="movie_img" src="../images/Bhari.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  2h 10min
+                </p>
+                <p class="view text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-eye-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M10.5 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+                    <path
+                      d="M0 8s3-5.5 8-5.5S16 8 16 8s-3 5.5-8 5.5S0 8 0 8m8 3.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7"
+                    />
+                  </svg>
+                  1.8K
+                </p>
+              </div>
+            </div>
+            <div class="category-card card2 card2-5">
+              <img class="movie_img" src="../images/Pathan.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  2h 20min
+                </p>
+                <p class="view text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-eye-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M10.5 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+                    <path
+                      d="M0 8s3-5.5 8-5.5S16 8 16 8s-3 5.5-8 5.5S0 8 0 8m8 3.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7"
+                    />
+                  </svg>
+                  3K
+                </p>
+              </div>
+            </div>
+            <div class="category-card card2 card2-5">
+              <img class="movie_img" src="../images/ant-man.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  1h 42min
+                </p>
+                <p class="view text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-eye-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M10.5 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+                    <path
+                      d="M0 8s3-5.5 8-5.5S16 8 16 8s-3 5.5-8 5.5S0 8 0 8m8 3.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7"
+                    />
+                  </svg>
+                  5K
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cards-section">
+          <div class="section-header">
+            <p class="heading section-title">New Releases</p>
+            <div class="slider">
+              <button class="slider-btn">
+                <img src="../images/left arrow icon.png" alt="" />
+              </button>
+              <div class="slider-indicators">
+                <div class="slider-indicator-active"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+              </div>
+              <button class="slider-btn">
+                <img src="../images/right arrow icon.png" alt="" />
+              </button>
+            </div>
+          </div>
+          <div class="section-cards gap1">
+            <div class="category-card card2 card2-5">
+              <img class="movie_img" src="../images/Adipurush.png" alt="" />
+              <p class="text1 release-date">Released at 14 April 2023</p>
+            </div>
+            <div class="category-card card2 card2-5">
+              <img class="movie_img" src="../images/gunman.png" alt="" />
+              <p class="text1 release-date">Released at 22 April 2023</p>
+            </div>
+            <div class="category-card card2 card2-5">
+              <img class="movie_img" src="../images/sin city.png" alt="" />
+              <p class="text1 release-date">Released at 13 April 2023</p>
+            </div>
+            <div class="category-card card2 card2-5">
+              <img
+                class="movie_img"
+                src="../images/the tomorrow war.png"
+                alt=""
+              />
+              <p class="text1 release-date">Released at 19 April 2023</p>
+            </div>
+            <div class="category-card card2 card2-5">
+              <img class="movie_img" src="../images/Misfire.png" alt="" />
+              <p class="text1 release-date">Released at 11 April 2023</p>
+            </div>
+          </div>
+        </div>
+        <div class="cards-section">
+          <div class="section-header">
+            <p class="heading section-title">Must - Watch Movies</p>
+            <div class="slider">
+              <button class="slider-btn">
+                <img src="../images/left arrow icon.png" alt="" />
+              </button>
+              <div class="slider-indicators">
+                <div class="slider-indicator-active"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+              </div>
+              <button class="slider-btn">
+                <img src="../images/right arrow icon.png" alt="" />
+              </button>
+            </div>
+          </div>
+          <div class="section-cards gap1">
+            <div
+              class="category-card card2 card_mobile"
+              onclick="window.location.href = './movies.html'"
+            >
+              <img class="movie_img1" src="../images/Kantara.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  1h 57min
+                </p>
+                <div class="rating text1">
+                  <div class="starscontainer">
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/half_star.png" alt="" />
+                  </div>
+                  20K
+                </div>
+              </div>
+            </div>
+            <div class="category-card card2 card_mobile">
+              <img class="movie_img1" src="../images/Pushba 2.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  1h 30min
+                </p>
+                <div class="rating text1">
+                  <div class="starscontainer">
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/empty_star.png" alt="" />
+                  </div>
+                  20K
+                </div>
+              </div>
+            </div>
+            <div class="category-card card2 card_mobile">
+              <img
+                class="movie_img1"
+                src="../images/blade runner 2049.png"
+                alt=""
+              />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  1h 42min
+                </p>
+                <div class="rating text1">
+                  <div class="starscontainer">
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/half_star.png" alt="" />
+                  </div>
+                  20K
+                </div>
+              </div>
+            </div>
+            <div class="category-card card2 card_mobile">
+              <img class="movie_img1" src="../images/Adipurush.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  2h 10min
+                </p>
+                <div class="rating text1">
+                  <div class="starscontainer">
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/empty_star.png" alt="" />
+                  </div>
+                  20K
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="media d_none_mobile">
+      <div class="media-type"><p class="text1 media-title">Shows</p></div>
+      <div class="media-cards">
+        <div class="cards-section">
+          <div class="section-header">
+            <p class="heading section-title categories-title">Our Genres</p>
+            <div class="slider">
+              <button class="slider-btn">
+                <img src="../images/left arrow icon.png" alt="" />
+              </button>
+              <div class="slider-indicators">
+                <div class="slider-indicator-active"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+              </div>
+              <button class="slider-btn">
+                <img src="../images/right arrow icon.png" alt="" />
+              </button>
+            </div>
+          </div>
+          <div class="section-cards">
+            <div class="category-card">
+              <div class="category-card-imgs">
+                <img src="../images/Punch.png" alt="" />
+                <img src="../images/balck panther.png" alt="" />
+                <img src="../images/the Batman.png" alt="" />
+                <img src="../images/Expendables 2.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <p class="category-card-title text1">Action</p>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="category-card">
+              <div class="category-card-imgs">
+                <img src="../images/ARCHER.png" alt="" />
+                <img src="../images/Jungle Cruise.png" alt="" />
+                <img src="../images/Jack the giant slayer.png" alt="" />
+                <img src="../images/The Golden Compass.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <p class="category-card-title text1">Adventure</p>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="category-card">
+              <div class="category-card-imgs">
+                <img src="../images/Good Newwz.png" alt="" />
+                <img src="../images/Central Intelligence.png" alt="" />
+                <img src="../images/Bhool Bhulaiyaa.png" alt="" />
+                <img src="../images/Udanchhoo.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <p class="category-card-title text1">Comedy</p>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="category-card">
+              <div class="category-card-imgs">
+                <img src="../images/Family Drama.png" alt="" />
+                <img src="../images/Joker.png" alt="" />
+                <img src="../images/painkillers.png" alt="" />
+                <img src="../images/BHOLAA.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <p class="category-card-title text1">Drama</p>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="category-card">
+              <div class="category-card-imgs">
+                <img src="../images/US.png" alt="" />
+                <img src="../images/scream.png" alt="" />
+                <img src="../images/The FleshEater.png" alt="" />
+                <img src="../images/The Human Centipdede.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <p class="category-card-title text1">Horror</p>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cards-section">
+          <div class="section-header">
+            <p class="heading section-title categories-title">
+              Popular Top 10 In Genres
+            </p>
+            <div class="slider">
+              <button class="slider-btn">
+                <img src="../images/left arrow icon.png" alt="" />
+              </button>
+              <div class="slider-indicators">
+                <div class="slider-indicator-active"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+              </div>
+              <button class="slider-btn">
+                <img src="../images/right arrow icon.png" alt="" />
+              </button>
+            </div>
+          </div>
+          <div class="section-cards">
+            <div class="card1 category-card">
+              <div class="category-card-imgs">
+                <img src="../images/wanda vision.png" alt="" />
+                <img src="../images/avengers end game (2).png" alt="" />
+                <img src="../images/Stranger things (2).png" alt="" />
+                <img src="../images/arrow.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <div class="cardtitle">
+                  <p class="text1 Top-10">Top 10 In</p>
+                  <p class="text1 category-card-title">Action</p>
+                </div>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="card1 category-card">
+              <div class="category-card-imgs">
+                <img src="../images/ARCHER.png" alt="" />
+                <img src="../images/Jungle Cruise.png" alt="" />
+                <img src="../images/immortals.png" alt="" />
+                <img src="../images/movie.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <div class="cardtitle">
+                  <p class="text1 Top-10">Top 10 In</p>
+                  <p class="text1 category-card-title">Adventure</p>
+                </div>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="card1 category-card">
+              <div class="category-card-imgs">
+                <img src="../images/Central Intelligence.png" alt="" />
+                <img src="../images/Pagal pant.png" alt="" />
+                <img src="../images/Nanu jaanu.png" alt="" />
+                <img src="../images/Brides maids.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <div class="cardtitle">
+                  <p class="text1 Top-10">Top 10 In</p>
+                  <p class="text1 category-card-title">Comedy</p>
+                </div>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+            <div class="card1 category-card">
+              <div class="category-card-imgs">
+                <img src="../images/the dark society.png" alt="" />
+                <img src="../images/Moonlight2.png" alt="" />
+                <img src="../images/the hole.png" alt="" />
+                <img src="../images/tenet.png" alt="" />
+              </div>
+              <div class="category-card-footer">
+                <div class="cardtitle">
+                  <p class="text1 Top-10">Top 10 In</p>
+                  <p class="text1 category-card-title">Drama</p>
+                </div>
+                <img src="../images/right arrow icon2.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cards-section">
+          <div class="section-header">
+            <p class="heading section-title">Trending Shows Now</p>
+            <div class="slider">
+              <button class="slider-btn">
+                <img src="../images/left arrow icon.png" alt="" />
+              </button>
+              <div class="slider-indicators">
+                <div class="slider-indicator-active"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+              </div>
+              <button class="slider-btn">
+                <img src="../images/right arrow icon.png" alt="" />
+              </button>
+            </div>
+          </div>
+          <div class="section-cards gap1">
+            <div class="category-card card2">
+              <img
+                class="movie_img2"
+                src="../images/Stranger things (3).png"
+                alt=""
+              />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  8h 20min
+                </p>
+                <div class="text1 rating">
+                  <img src="../images/layers_icon.png" alt="" />
+                  5 Season
+                </div>
+              </div>
+            </div>
+            <div class="category-card card2">
+              <img class="movie_img2" src="../images/Money heist.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  12h 23min
+                </p>
+                <div class="text1 rating">
+                  <img src="../images/layers_icon.png" alt="" />
+                  5 Season
+                </div>
+              </div>
+            </div>
+            <div class="category-card card2">
+              <img class="movie_img2" src="../images/Lucifer.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  14h 30min
+                </p>
+                <div class="text1 rating">
+                  <img src="../images/layers_icon.png" alt="" />
+                  3 Season
+                </div>
+              </div>
+            </div>
+            <div class="category-card card2">
+              <img class="movie_img2" src="../images/the gray man.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  7h 40min
+                </p>
+                <div class="text1 rating">
+                  <img src="../images/layers_icon.png" alt="" />
+                  2 Season
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cards-section">
+          <div class="section-header">
+            <p class="heading section-title">New Released Shows</p>
+            <div class="slider">
+              <button class="slider-btn">
+                <img src="../images/left arrow icon.png" alt="" />
+              </button>
+              <div class="slider-indicators">
+                <div class="slider-indicator-active"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+              </div>
+              <button class="slider-btn">
+                <img src="../images/right arrow icon.png" alt="" />
+              </button>
+            </div>
+          </div>
+          <div class="section-cards gap1">
+            <div class="category-card card2">
+              <img class="movie_img2" src="../images/High town.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  12h 23min
+                </p>
+                <div class="text1 rating">
+                  <img src="../images/layers_icon.png" alt="" />
+                  5 Season
+                </div>
+              </div>
+            </div>
+            <div class="category-card card2">
+              <img class="movie_img2" src="../images/Mirzapur.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  7h 40min
+                </p>
+                <div class="text1 rating">
+                  <img src="../images/layers_icon.png" alt="" />
+                  2 Season
+                </div>
+              </div>
+            </div>
+            <div class="category-card card2">
+              <img class="movie_img2" src="../images/Breathe.png  " alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  8h 20min
+                </p>
+                <div class="text1 rating">
+                  <img src="../images/layers_icon.png" alt="" />
+                  4 Season
+                </div>
+              </div>
+            </div>
+            <div class="category-card card2">
+              <img
+                class="movie_img2"
+                src="../images/peckey blinders.png"
+                alt=""
+              />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  10h 30min
+                </p>
+                <div class="text1 rating">
+                  <img src="../images/layers_icon.png" alt="" />
+                  2 Season
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cards-section">
+          <div class="section-header">
+            <p class="heading section-title">Must - Watch Shows</p>
+            <div class="slider">
+              <button class="slider-btn">
+                <img src="../images/left arrow icon.png" alt="" />
+              </button>
+              <div class="slider-indicators">
+                <div class="slider-indicator-active"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+                <div class="slider-indicator"></div>
+              </div>
+              <button class="slider-btn">
+                <img src="../images/right arrow icon.png" alt="" />
+              </button>
+            </div>
+          </div>
+          <div class="section-cards gap1">
+            <div class="category-card card2 card_mobile">
+              <img class="movie_img1" src="../images/Duranga.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  1h 42min
+                </p>
+                <div class="rating text1">
+                  <div class="starscontainer">
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/half_star.png" alt="" />
+                  </div>
+                  20K
+                </div>
+              </div>
+            </div>
+            <div class="category-card card2 card_mobile">
+              <img
+                class="movie_img1"
+                src="../images/Money heist (2).png"
+                alt=""
+              />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  1h 42min
+                </p>
+                <div class="rating text1">
+                  <div class="starscontainer">
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                  </div>
+                  20K
+                </div>
+              </div>
+            </div>
+            <div class="category-card card2 card_mobile">
+              <img class="movie_img1" src="../images/Mai.png" alt="" />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  1h 42min
+                </p>
+                <div class="rating text1">
+                  <div class="starscontainer">
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/empty_star.png" alt="" />
+                  </div>
+                  20K
+                </div>
+              </div>
+            </div>
+            <div
+              class="category-card card2 card_mobile"
+              onclick="window.location.href = 'shows.html'"
+            >
+              <img
+                class="movie_img1"
+                src="../images/Stranger things (3).png"
+                alt=""
+              />
+              <div class="category-card-footer">
+                <p class="movie_length text1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                  </svg>
+                  1h 42min
+                </p>
+                <div class="rating text1">
+                  <div class="starscontainer">
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/full_star.png" alt="" />
+                    <img src="../images/half_star.png" alt="" />
+                  </div>
+                  20K
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="cta">
+      <div class="cta-posters">
+        <img src="../images/Money Heist Korea.png" alt="movie_poster" />
+        <img src="../images/Stranger things.png" alt="movie_poster" />
+        <img src="../images/1899.png" alt="movie_poster" />
+        <img src="../images/the Sandman.png" alt="movie_poster" />
+        <img src="../images/Wednesday.png" alt="movie_poster" />
+        <img src="../images/GLOW.png" alt="movie_poster" />
+        <img src="../images/Shadow and Bone.png" alt="movie_poster" />
+        <img src="../images/YOU.png" alt="movie_poster" />
+        <img src="../images/Netflix.png" alt="movie_poster" />
+        <img src="../images/Jupiters legacy.png" alt="movie_poster" />
+        <img src="../images/did you try.png" alt="movie_poster" />
+        <img src="../images/the blind.png" alt="movie_poster" />
+        <img src="../images/daredevil.png" alt="movie_poster" />
+        <img src="../images/GHOUL.png" alt="movie_poster" />
+        <img src="../images/Lock and key.png" alt="movie_poster" />
+        <img src="../images/the gray man.png" alt="movie_poster" />
+        <img src="../images/avengers end game.png" alt="movie_poster" />
+        <img src="../images/THOR Love and thunder.png" alt="movie_poster" />
+        <img src="../images/balck panther.png" alt="movie_poster" />
+        <img src="../images/Moonlight.png" alt="movie_poster" />
+        <img src="../images/the Batman.png" alt="movie_poster" />
+        <img src="../images/Airlift.png" alt="movie_poster" />
+        <img src="../images/seven.png" alt="movie_poster" />
+        <img src="../images/ant-man.png" alt="movie_poster" />
+        <img src="../images/Grimspy.png" alt="movie_poster" />
+        <img src="../images/Queen.png" alt="movie_poster" />
+        <img src="../images/the deer hunter.png" alt="movie_poster" />
+        <img src="../images/captain marvel.png" alt="movie_poster" />
+        <img
+          src="../images/Harry potter and the sorcerer's stone.png"
+          alt="movie_poster"
+        />
+        <img
+          src="../images/captain amerca the first avenger.png"
+          alt="movie_poster"
+        />
+        <img src="../images/wanda vision.png" alt="movie_poster" />
+        <img src="../images/Joy.png" alt="movie_poster" />
+        <img src="../images/DORA.png" alt="movie_poster" />
+        <img src="../images/Jai Ho Rambo.png" alt="movie_poster" />
+        <img src="../images/GOLD.png" alt="movie_poster" />
+        <img src="../images/Avengers age of ultron.png" alt="movie_poster" />
+      </div>
+      <div class="cta-content">
+        <p class="cta-title heading">Start your free trial today!</p>
+        <p class="cta-description text1">
+          This is a clear and concise call to action that encourages users to
+          sign up for a free trial of StreamVibe.
+        </p>
+      </div>
+      <button class="freetrail_btn text1">Start a Free Trail</button>
+    </div>
+    <footer>
+      <div class="footer-top">
+        <div class="footer-column">
+          <p class="footer-column-title heading">Home</p>
+          <div class="footer-colums-links">
+            <a class="text1" href="../index.html">Categories</a>
+            <a class="text1" href="../index.html">Devices</a>
+            <a class="text1" href="../index.html">Pricing</a>
+            <a class="text1" href="../index.html">FAQ</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title heading">Movies</p>
+          <div class="footer-colums-links">
+            <a class="text1" href="./movies_shows.html">Gernes</a>
+            <a class="text1" href="./movies_shows.html">Trending</a>
+            <a class="text1" href="./movies_shows.html">New Release</a>
+            <a class="text1" href="./movies_shows.html">Popular</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title heading">Shows</p>
+          <div class="footer-colums-links">
+            <a class="text1" href="./movies_shows.html">Gernes</a>
+            <a class="text1" href="./movies_shows.html">Trending</a>
+            <a class="text1" href="./movies_shows.html">New Release</a>
+            <a class="text1" href="./movies_shows.html">Popular</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title heading">Support</p>
+          <div class="footer-colums-links">
+            <a class="text1" href="./support.html">Contact Us</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title heading">Subscription</p>
+          <div class="footer-colums-links">
+            <a class="text1" href="./subscriptions.html">Plans</a>
+            <a class="text1" href="./subscriptions.html">Features</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title heading">Connect With Us</p>
+          <div class="footer-social">
+            <button class="footer-social-btn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-facebook"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"
+                />
+              </svg>
+            </button>
+            <button class="footer-social-btn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-twitter"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"
+                />
+              </svg>
+            </button>
+            <button class="footer-social-btn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-linkedin"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright text1">
+          @2023 streamvib, All Rights Reserved
+        </p>
+        <div class="footer-legal">
+          <a class="footer-legal-link text1" href="">Terms of Use</a> |
+          <a class="footer-legal-link text1" href="">Privacy Policy</a> |
+          <a class="footer-legal-link text1" href="">Cookie Policy</a>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../JS/script.js"></script>
+  </body>
+</html>

@@ -10,84 +10,195 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/8.5.0/mdb.min.css"
+    />
     <link rel="stylesheet" href="./styles/style.css" />
   </head>
   <body>
-    <div class="container1">
-      <nav>
-        <img src="./images/Logo.png" class="logo" alt="Logo" />
-        <div class="buttonscontainer">
-          <a href="./index.html"><button>Home</button></a>
-          <a href="./pages/movie&shows.html">Movies & Shows</a>
-          <a href="">Support</a>
-          <a href="./pages/subscriptions.html">Subscriptions</a>
+    <nav class="navbar m-0">
+      <div class="container-fluid">
+        <div
+          class="offcanvas offcanvas-end"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">StreamVibe</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./pages/movies_shows.html">Movies & Shows</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./pages/support.html">Support</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./pages/subscriptions.html">Subscriptions</a>
+              </li>
+            </ul>
+            <form class="d-flex mt-3" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
         </div>
-        <div class="buttonscontainer1">
-          <img src="./images/Search-Icon.png" alt="Search-icon" />
-          <img src="./images/Bell-icon.png" alt="Bell-icon" />
+      </div>
+    </nav>
+    <div class="hero w-100 position-relative">
+      <nav class="home-nav">
+        <img src="./images/Logo.png" class="nav-logo" alt="Logo" />
+        <div class="nav-links home">
+          <button
+            class="nav-link-active text1"
+            onclick="window.location.href = './index.html'"
+          >
+            Home
+          </button>
+          <button
+            class="nav-link text1"
+            onclick="window.location.href = './pages/movies_shows.html'"
+          >
+            Movies & Shows
+          </button>
+          <button
+            class="nav-link text1"
+            onclick="window.location.href = './pages/support.html'"
+          >
+            Support
+          </button>
+          <button
+            class="nav-link text1"
+            onclick="window.location.href = './pages/Subscriptions.html'"
+          >
+            Subscriptions
+          </button>
         </div>
-        <button class="menubutton">
+        <div class="nav-actions">
+          <button class="nav-icon-btn">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-search"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"
+              />
+            </svg>
+          </button>
+          <button class="nav-icon-btn">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-bell"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2M8 1.918l-.797.161A4 4 0 0 0 4 6c0 .628-.134 2.197-.459 3.742-.16.767-.376 1.566-.663 2.258h10.244c-.287-.692-.502-1.49-.663-2.258C12.134 8.197 12 6.628 12 6a4 4 0 0 0-3.203-3.92zM14.22 12c.223.447.481.801.78 1H1c.299-.199.557-.553.78-1C2.68 10.2 3 6.88 3 6c0-2.42 1.72-4.44 4.005-4.901a1 1 0 1 1 1.99 0A5 5 0 0 1 13 6c0 .88.32 4.2 1.22 6"
+              />
+            </svg>
+          </button>
+        </div>
+        <button
+          class="navbar-toggler menubtn"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation"
+        >
           <img src="./images/mobile-search-icon.svg" alt="mobile-icon" />
         </button>
       </nav>
-      <div class="subcontainer">
-        <img src="./images/Abstract Design.png" class="abstractdesign" alt="" />
+      <div class="hero-background">
+        <img
+          src="./images/Abstract Design.png"
+          class="abstractdesign"
+          alt="abstractdesign_logo"
+        />
         <img
           src="./images/Abstract Design (1).png"
           class="abstractdesign"
-          alt=""
+          alt="abstractdesign_logo"
         />
         <img
           src="./images/Abstract Design (2).png"
           class="abstractdesign"
-          alt=""
+          alt="abstractdesign_logo"
         />
-        <div class="imagecontainer">
-          <img src="./images/Money Heist Korea.png" alt="" />
-          <img src="./images/Stranger things.png" alt="" />
-          <img src="./images/1899.png" alt="" />
-          <img src="./images/the Sandman.png" alt="" />
-          <img src="./images/Wednesday.png" alt="" />
-          <img src="./images/GLOW.png" alt="" />
-          <img src="./images/Shadow and Bone.png" alt="" />
-          <img src="./images/YOU.png" alt="" />
-          <img src="./images/Netflix.png" alt="" />
-          <img src="./images/Jupiters legacy.png" alt="" />
-          <img src="./images/did you try.png" alt="" />
-          <img src="./images/the blind.png" alt="" />
-          <img src="./images/daredevil.png" alt="" />
-          <img src="./images/GHOUL.png" alt="" />
-          <img src="./images/Lock and key.png" alt="" />
-          <img src="./images/the gray man.png" alt="" />
-          <img src="./images/avengers end game.png" alt="" />
-          <img src="./images/THOR Love and thunder.png" alt="" />
-          <img src="./images/balck panther.png" alt="" />
-          <img src="./images/Moonlight.png" alt="" />
-          <img src="./images/the Batman.png" alt="" />
-          <img src="./images/Airlift.png" alt="" />
-          <img src="./images/seven.png" alt="" />
-          <img src="./images/ant-man.png" alt="" />
-          <img src="./images/Grimspy.png" alt="" />
-          <img src="./images/Queen.png" alt="" />
-          <img src="./images/the deer hunter.png" alt="" />
-          <img src="./images/captain marvel.png" alt="" />
+        <div class="hero-posters">
+          <img src="./images/Money Heist Korea.png" alt="movie_poster" />
+          <img src="./images/Stranger things.png" alt="movie_poster" />
+          <img src="./images/1899.png" alt="movie_poster" />
+          <img src="./images/the Sandman.png" alt="movie_poster" />
+          <img src="./images/Wednesday.png" alt="movie_poster" />
+          <img src="./images/GLOW.png" alt="movie_poster" />
+          <img src="./images/Shadow and Bone.png" alt="movie_poster" />
+          <img src="./images/YOU.png" alt="movie_poster" />
+          <img src="./images/Netflix.png" alt="movie_poster" />
+          <img src="./images/Jupiters legacy.png" alt="movie_poster" />
+          <img src="./images/did you try.png" alt="movie_poster" />
+          <img src="./images/the blind.png" alt="movie_poster" />
+          <img src="./images/daredevil.png" alt="movie_poster" />
+          <img src="./images/GHOUL.png" alt="movie_poster" />
+          <img src="./images/Lock and key.png" alt="movie_poster" />
+          <img src="./images/the gray man.png" alt="movie_poster" />
+          <img src="./images/avengers end game.png" alt="movie_poster" />
+          <img src="./images/THOR Love and thunder.png" alt="movie_poster" />
+          <img src="./images/balck panther.png" alt="movie_poster" />
+          <img src="./images/Moonlight.png" alt="movie_poster" />
+          <img src="./images/the Batman.png" alt="movie_poster" />
+          <img src="./images/Airlift.png" alt="movie_poster" />
+          <img src="./images/seven.png" alt="movie_poster" />
+          <img src="./images/ant-man.png" alt="movie_poster" />
+          <img src="./images/Grimspy.png" alt="movie_poster" />
+          <img src="./images/Queen.png" alt="movie_poster" />
+          <img src="./images/the deer hunter.png" alt="movie_poster" />
+          <img src="./images/captain marvel.png" alt="movie_poster" />
           <img
             src="./images/Harry potter and the sorcerer's stone.png"
-            alt=""
+            alt="movie_poster"
           />
-          <img src="./images/captain amerca the first avenger.png" alt="" />
-          <img src="./images/wanda vision.png" alt="" />
-          <img src="./images/Joy.png" alt="" />
-          <img src="./images/DORA.png" alt="" />
-          <img src="./images/Jai Ho Rambo.png" alt="" />
-          <img src="./images/GOLD.png" alt="" />
-          <img src="./images/Avengers age of ultron.png" alt="" />
+          <img
+            src="./images/captain amerca the first avenger.png"
+            alt="movie_poster"
+          />
+          <img src="./images/wanda vision.png" alt="movie_poster" />
+          <img src="./images/Joy.png" alt="movie_poster" />
+          <img src="./images/DORA.png" alt="movie_poster" />
+          <img src="./images/Jai Ho Rambo.png" alt="movie_poster" />
+          <img src="./images/GOLD.png" alt="movie_poster" />
+          <img src="./images/Avengers age of ultron.png" alt="movie_poster" />
         </div>
       </div>
-      <div class="subcontainer1">
-        <div class="textcontainer">
-          <p>The Best Streaming Experience</p>
-          <p>
+      <div class="hero-content">
+        <div class="hero-title">
+          <p class="title text1">The Best Streaming Experience</p>
+          <p class="text1 hero-description">
             StreamVibe is the best streaming experience for watching your
             favorite movies and shows on demand, anytime, anywhere. With
             StreamVibe, you can enjoy a wide variety of content, including the
@@ -95,333 +206,548 @@
             can also create your own watchlists, so you can easily find the
             content you want to watch.
           </p>
-          <p>
+          <p class="hero-description text1">
             StreamVibe is the best streaming experience for watching your
             favorite movies and shows on demand, anytime, anywhere.
           </p>
         </div>
-        <button class="button">
-          <img src="./images/Icon.png" alt="" />
+        <button class="hero-btn text1">
+          <img src="./images/Icon.png" alt="play_btn_img" />
           Start Watching Now
         </button>
       </div>
     </div>
-    <div class="container2">
-      <div class="subcontainer2 d-flex">
-        <div class="text-container1">
-          <p class="lh-base fw-bold">Explore our wide variety of categories</p>
-          <p class="lh-base fw-normal">
+    <div class="categories">
+      <div class="categories-header">
+        <div class="categories-content">
+          <p class="heading categories-title">
+            Explore our wide variety of categories
+          </p>
+          <p class="text1 categories-description">
             Whether you're looking for a comedy to make you laugh, a drama to
             make you think, or a documentary to learn something new
           </p>
         </div>
-        <div class="buttonscontainer2">
-          <button><img src="./images/left arrow icon.png" alt="" /></button>
-          <div class="IndicatorsContainer">
-            <div class="shap"></div>
-            <div class="shap"></div>
-            <div class="shap"></div>
-            <div class="shap"></div>
+        <div class="slider">
+          <button class="slider-btn">
+            <img src="./images/left arrow icon.png" alt="left_arrow" />
+          </button>
+          <div class="slider-indicators">
+            <div class="slider-indicator-active"></div>
+            <div class="slider-indicator"></div>
+            <div class="slider-indicator"></div>
+            <div class="slider-indicator"></div>
           </div>
-          <button><img src="./images/right arrow icon.png" alt="" /></button>
+          <button class="slider-btn">
+            <img src="./images/right arrow icon.png" alt="right_arrow" />
+          </button>
         </div>
       </div>
-      <div class="subcontainer3">
-        <div class="card">
-          <div class="imagecontainer">
-            <img src="./images/Punch.png" alt="" />
-            <img src="./images/balck panther.png" alt="" />
-            <img src="./images/the Batman.png" alt="" />
-            <img src="./images/Expendables 2.png" alt="" />
+      <div class="categories-cards">
+        <div class="category-card">
+          <div class="category-card-imgs">
+            <img src="./images/Punch.png" alt="movie_poster" />
+            <img src="./images/balck panther.png" alt="movie_poster" />
+            <img src="./images/the Batman.png" alt="movie_poster" />
+            <img src="./images/Expendables 2.png" alt="movie_poster" />
           </div>
-          <div class="small_container">
-            <p>Action</p>
-            <img src="./images/right arrow icon2.png" alt="" />
-          </div>
-        </div>
-        <div class="card">
-          <div class="imagecontainer">
-            <img src="./images/ARCHER.png" alt="" />
-            <img src="./images/Jungle Qruise.png" alt="" />
-            <img src="./images/Jack the giant slayer.png" alt="" />
-            <img src="./images/The Golden Compass.png" alt="" />
-          </div>
-          <div class="small_container">
-            <p>Adventure</p>
-            <img src="./images/right arrow icon2.png" alt="" />
+          <div class="category-card-footer">
+            <p class="category-card-title text1">Action</p>
+            <img src="./images/right arrow icon2.png" alt="right_arrow" />
           </div>
         </div>
-        <div class="card">
-          <div class="imagecontainer">
-            <img src="./images/Good Newwz.png" alt="" />
-            <img src="./images/Central Intelligence.png" alt="" />
-            <img src="./images/Bhool Bhulaiyaa.png" alt="" />
-            <img src="./images/Udanchhoo.png" alt="" />
+        <div class="category-card">
+          <div class="category-card-imgs">
+            <img src="./images/ARCHER.png" alt="movie_poster" />
+            <img src="./images/Jungle Cruise.png" alt="movie_poster" />
+            <img src="./images/Jack the giant slayer.png" alt="movie_poster" />
+            <img src="./images/The Golden Compass.png" alt="movie_poster" />
           </div>
-          <div class="small_container">
-            <p>Comedy</p>
-            <img src="./images/right arrow icon2.png" alt="" />
-          </div>
-        </div>
-        <div class="card">
-          <div class="imagecontainer">
-            <img src="./images/Family Drama.png" alt="" />
-            <img src="./images/Joker.png" alt="" />
-            <img src="./images/painkillers.png" alt="" />
-            <img src="./images/BHOLAA.png" alt="" />
-          </div>
-          <div class="small_container">
-            <p>Drama</p>
-            <img src="./images/right arrow icon2.png" alt="" />
+          <div class="category-card-footer">
+            <p class="category-card-title text1">Adventure</p>
+            <img src="./images/right arrow icon2.png" alt="right_arrow" />
           </div>
         </div>
-        <div class="card">
-          <div class="imagecontainer">
-            <img src="./images/US.png" alt="" />
-            <img src="./images/scream.png" alt="" />
-            <img src="./images/The FleshEater.png" alt="" />
-            <img src="./images/The Human Centipdede.png" alt="" />
+        <div class="category-card">
+          <div class="category-card-imgs">
+            <img src="./images/Good Newwz.png" alt="movie_poster" />
+            <img src="./images/Central Intelligence.png" alt="movie_poster" />
+            <img src="./images/Bhool Bhulaiyaa.png" alt="movie_poster" />
+            <img src="./images/Udanchhoo.png" alt="movie_poster" />
           </div>
-          <div class="small_container">
-            <p>Horror</p>
-            <img src="./images/right arrow icon2.png" alt="" />
+          <div class="category-card-footer">
+            <p class="category-card-title text1">Comedy</p>
+            <img src="./images/right arrow icon2.png" alt="right_arrow" />
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="category-card-imgs">
+            <img src="./images/Family Drama.png" alt="movie_poster" />
+            <img src="./images/Joker.png" alt="movie_poster" />
+            <img src="./images/painkillers.png" alt="movie_poster" />
+            <img src="./images/BHOLAA.png" alt="movie_poster" />
+          </div>
+          <div class="category-card-footer">
+            <p class="category-card-title text1">Drama</p>
+            <img src="./images/right arrow icon2.png" alt="right_arrow" />
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="category-card-imgs">
+            <img src="./images/US.png" alt="movie_poster" />
+            <img src="./images/scream.png" alt="movie_poster" />
+            <img src="./images/The FleshEater.png" alt="movie_poster" />
+            <img src="./images/The Human Centipdede.png" alt="movie_poster" />
+          </div>
+          <div class="category-card-footer">
+            <p class="category-card-title text1">Horror</p>
+            <img src="./images/right arrow icon2.png" alt="right_arrow" />
           </div>
         </div>
       </div>
     </div>
-    <div class="container3">
-      <div class="textcontainer2">
-        <p>We Provide you streaming experience across various devices.</p>
-        <p>
+    <div class="devices">
+      <div class="devices-content">
+        <p class="devices-title heading">
+          We Provide you streaming experience across various devices.
+        </p>
+        <p class="devices-description text1">
           With StreamVibe, you can enjoy your favorite movies and TV shows
           anytime, anywhere. Our platform is designed to be compatible with a
           wide range of devices, ensuring that you never miss a moment of
           entertainment.
         </p>
+        <p class="devices-description text1">
+          With StreamVibe, you can enjoy your favorite movies and TV shows
+          anytime, anywhere.
+        </p>
       </div>
-      <div class="subcontainer4">
-        <div class="card1">
-          <div class="divcetitle">
-            <div class="iconcontainer">
-              <img src="./images/phone_icon.png" alt="" />
+      <div class="devices-cards">
+        <div class="device-card">
+          <div class="device-card-header">
+            <div class="device-card-icon">
+              <img src="./images/phone_icon.png" alt="phone_icon" />
             </div>
-            <p>Smartphones</p>
+            <p class="device-card-title heading">Smartphones</p>
           </div>
-          <p>
+          <p class="device-card-description text1">
             StreamVibe is optimized for both Android and iOS smartphones.
             Download our app from the Google Play Store or the Apple App Store
           </p>
         </div>
-        <div class="card1">
-          <div class="divcetitle">
-            <div class="iconcontainer">
-              <img src="./images/tablet_icon.png" alt="" />
+        <div class="device-card">
+          <div class="device-card-header">
+            <div class="device-card-icon">
+              <img src="./images/tablet_icon.png" alt="tablet_icon" />
             </div>
-            <p>Tablet</p>
+            <p class="device-card-title heading">Tablet</p>
           </div>
-          <p>
+          <p class="device-card-description text1">
             StreamVibe is optimized for both Android and iOS smartphones.
             Download our app from the Google Play Store or the Apple App Store
           </p>
         </div>
-        <div class="card1">
-          <div class="divcetitle">
-            <div class="iconcontainer">
-              <img src="./images/smart_TV_icon.png" alt="" />
+        <div class="device-card">
+          <div class="device-card-header">
+            <div class="device-card-icon">
+              <img src="./images/smart_TV_icon.png" alt="smart_TV_icon" />
             </div>
-            <p>Smart TV</p>
+            <p class="device-card-title heading">Smart TV</p>
           </div>
-          <p>
+          <p class="device-card-description text1">
             StreamVibe is optimized for both Android and iOS smartphones.
             Download our app from the Google Play Store or the Apple App Store
           </p>
         </div>
-        <div class="card1">
-          <div class="divcetitle">
-            <div class="iconcontainer">
-              <img src="./images/Laptop_icon.png" alt="" />
+        <div class="device-card">
+          <div class="device-card-header">
+            <div class="device-card-icon">
+              <img src="./images/Laptop_icon.png" alt="Laptop_icon" />
             </div>
-            <p>Laptops</p>
+            <p class="device-card-title heading">Laptops</p>
           </div>
-          <p>
+          <p class="device-card-description text1">
             StreamVibe is optimized for both Android and iOS smartphones.
             Download our app from the Google Play Store or the Apple App Store
           </p>
         </div>
-        <div class="card1">
-          <div class="divcetitle">
-            <div class="iconcontainer">
-              <img src="./images/gaming_console_icon.png" alt="" />
+        <div class="device-card">
+          <div class="device-card-header">
+            <div class="device-card-icon">
+              <img
+                src="./images/gaming_console_icon.png"
+                alt="gaming_console_icon"
+              />
             </div>
-            <p>Gaming Consoles</p>
+            <p class="device-card-title heading">Gaming Consoles</p>
           </div>
-          <p>
+          <p class="device-card-description text1">
             StreamVibe is optimized for both Android and iOS smartphones.
             Download our app from the Google Play Store or the Apple App Store
           </p>
         </div>
-        <div class="card1">
-          <div class="divcetitle">
-            <div class="iconcontainer">
-              <img src="./images/VR_headset_icon.png" alt="" />
+        <div class="device-card">
+          <div class="device-card-header">
+            <div class="device-card-icon">
+              <img src="./images/VR_headset_icon.png" alt="VR_headset_icon" />
             </div>
-            <p>VR Headsets</p>
+            <p class="device-card-title heading">VR Headsets</p>
           </div>
-          <p>
+          <p class="device-card-description text1">
             StreamVibe is optimized for both Android and iOS smartphones.
             Download our app from the Google Play Store or the Apple App Store
           </p>
         </div>
       </div>
     </div>
-    <div class="faq_section">
-      <div class="subcontainer5">
-        <div class="textcontainer3">
-          <p>Frequently Asked Questions</p>
-          <p>
+    <div class="faq">
+      <div class="faq-header">
+        <div class="faq-content">
+          <p class="faq-title heading">Frequently Asked Questions</p>
+          <p class="faq-description text1">
             Got questions? We've got answers! Check out our FAQ section to find
             answers to the most common questions about StreamVibe.
           </p>
         </div>
-        <button>Ask a Question</button>
+        <button class="faq-btn text1">Ask a Question</button>
       </div>
-      <div class="subcontainer6">
-        <div class="FAQ_container">
-          <div class="FAQ">
-            <div class="textcontainer4">
-              <div class="numbercontainer">01</div>
-              What is StreamVibe?
+      <div class="faq-cards">
+        <div class="faq-column">
+          <div class="faq-card active">
+            <div class="faq-card-num heading">01</div>
+            <div class="faq-card-content">
+              <p class="faq-card-question text1">What is StreamVibe?</p>
+              <p class="faq-card-answer text1">
+                StreamVibe is a streaming service that allows you to watch
+                movies and shows on demand.
+              </p>
             </div>
-            <img src="./images/plus_icon.png" alt="" />
+            <div class="plusminus active"></div>
           </div>
           <div class="line"></div>
-          <div class="FAQ">
-            <div class="textcontainer4">
-              <div class="numbercontainer">02</div>
-              How much does StreamVibe cost
+          <div class="faq-card">
+            <div class="faq-card-num heading">02</div>
+            <div class="faq-card-content">
+              <p class="faq-card-question text1">
+                How much does StreamVibe cost?
+              </p>
+              <p class="faq-card-answer text1">
+                StreamVibe is a streaming service that allows you to watch
+                movies and shows on demand.
+              </p>
             </div>
-            <img src="./images/plus_icon.png" alt="" />
+            <div class="plusminus"></div>
           </div>
           <div class="line"></div>
-          <div class="FAQ">
-            <div class="textcontainer4">
-              <div class="numbercontainer">03</div>
-              What content is available on StreamVibe
+          <div class="faq-card">
+            <div class="faq-card-num heading">03</div>
+            <div class="faq-card-content">
+              <p class="faq-card-question text1">
+                What content is available on StreamVibe?
+              </p>
+              <p class="faq-card-answer text1">
+                StreamVibe is a streaming service that allows you to watch
+                movies and shows on demand.
+              </p>
             </div>
-            <img src="./images/plus_icon.png" alt="" />
+            <div class="plusminus"></div>
           </div>
           <div class="line"></div>
-          <div class="FAQ">
-            <div class="textcontainer4">
-              <div class="numbercontainer">04</div>
-              How can I watch StreamVibe
+          <div class="faq-card">
+            <div class="faq-card-num heading">04</div>
+            <div class="faq-card-content">
+              <p class="faq-card-question text1">How can I watch StreamVibe?</p>
+              <p class="faq-card-answer text1">
+                StreamVibe is a streaming service that allows you to watch
+                movies and shows on demand.
+              </p>
             </div>
-            <img src="./images/plus_icon.png" alt="" />
+            <div class="plusminus"></div>
           </div>
         </div>
-        <div class="FAQ_container">
-          <div class="FAQ">
-            <div class="textcontainer4">
-              <div class="numbercontainer">05</div>
-              How do I sign up for StreamVibe
+        <div class="faq-column">
+          <div class="faq-card">
+            <div class="faq-card-num heading">05</div>
+            <div class="faq-card-content">
+              <p class="faq-card-question text1">
+                How do I sign up for StreamVibe?
+              </p>
+              <p class="faq-card-answer text1">
+                StreamVibe is a streaming service that allows you to watch
+                movies and shows on demand.
+              </p>
             </div>
-            <img src="./images/plus_icon.png" alt="" />
+            <div class="plusminus"></div>
           </div>
           <div class="line"></div>
-          <div class="FAQ">
-            <div class="textcontainer4">
-              <div class="numbercontainer">06</div>
-              How do I sign up for StreamVibe
+          <div class="faq-card">
+            <div class="faq-card-num heading">06</div>
+            <div class="faq-card-content">
+              <p class="faq-card-question text1">
+                How do I sign up for StreamVibe?
+              </p>
+              <p class="faq-card-answer text1">
+                StreamVibe is a streaming service that allows you to watch
+                movies and shows on demand.
+              </p>
             </div>
-            <img src="./images/plus_icon.png" alt="" />
+            <div class="plusminus"></div>
           </div>
           <div class="line"></div>
-          <div class="FAQ">
-            <div class="textcontainer4">
-              <div class="numbercontainer">07</div>
-              How do I contact StreamVibe customer support
+          <div class="faq-card">
+            <div class="faq-card-num heading">07</div>
+            <div class="faq-card-content">
+              <p class="faq-card-question text1">
+                How do I contact StreamVibe customer support?
+              </p>
+              <p class="faq-card-answer text1">
+                StreamVibe is a streaming service that allows you to watch
+                movies and shows on demand.
+              </p>
             </div>
-            <img src="./images/plus_icon.png" alt="" />
+            <div class="plusminus"></div>
           </div>
           <div class="line"></div>
-          <div class="FAQ">
-            <div class="textcontainer4">
-              <div class="numbercontainer">08</div>
-              What are the StreamVibe payment methods
+          <div class="faq-card">
+            <div class="faq-card-num heading">08</div>
+            <div class="faq-card-content">
+              <p class="faq-card-question text1">
+                What are the StreamVibe payment methods?
+              </p>
+              <p class="faq-card-answer text1">
+                StreamVibe is a streaming service that allows you to watch
+                movies and shows on demand.
+              </p>
             </div>
-            <img src="./images/plus_icon.png" alt="" />
+            <div class="plusminus"></div>
           </div>
         </div>
       </div>
     </div>
-    <div class="container4">
-      <div class="subcontainer7">
-        <div class="textcontainer5">
-          <p>Choose the plan that's right for you</p>
-          <p>
+    <div class="pricing">
+      <div class="pricing-header">
+        <div class="pricing-content">
+          <p class="pricing-title heading">
+            Choose the plan that's right for you
+          </p>
+          <p class="pricing-description text1">
             Join StreamVibe and select from our flexible subscription options
             tailored to suit your viewing preferences. Get ready for non-stop
             entertainment!
           </p>
         </div>
-        <div class="buttonscontainer3">
-          <button>Monthly</button>
-          <button>Yearly</button>
+        <div class="pricing-btns">
+          <button class="working_btn">Monthly</button>
+          <button class="wainting_btn">Yearly</button>
         </div>
       </div>
-      <div class="subcontainer8">
-        <div class="card2">
-          <div class="textcontainer6">
-            <p>Basic Plan</p>
-            <p>
+      <div class="pricing-cards">
+        <div class="pricing-card">
+          <div class="pricing-card-content">
+            <p class="pricing-card-title heading">Basic Plan</p>
+            <p class="pricing-card-description text1">
               Enjoy an extensive library of movies and shows, featuring a range
               of content, including recently released titles.
             </p>
           </div>
-          <div class="textcontainer7">
-            <p>$9.99</p>
-            <p>/month</p>
+          <div class="pricing-card-price">
+            <p class="price heading">$9.99<span class="text1">/month</span></p>
           </div>
-          <div class="buttonscontainer4">
-            <button>Start Free Trial</button>
-            <button>Choose Plan</button>
+          <div class="pricing-card-actions">
+            <button class="freetrail1_btn">Start Free Trial</button>
+            <button class="plan_btn">Choose Plan</button>
           </div>
         </div>
-        <div class="card2">
-          <div class="textcontainer6">
-            <p>Standard Plan</p>
-            <p>
+        <div class="pricing-card">
+          <div class="pricing-card-content">
+            <p class="pricing-card-title heading">Standard Plan</p>
+            <p class="pricing-card-description text1">
               Access to a wider selection of movies and shows, including most
               new releases and exclusive content
             </p>
           </div>
-          <div class="textcontainer7">
-            <p>$12.99</p>
-            <p>/month</p>
+          <div class="pricing-card-price">
+            <p class="price heading">$12.99<span class="text1">/month</span></p>
           </div>
-          <div class="buttonscontainer4">
-            <button>Start Free Trial</button>
-            <button>Choose Plan</button>
+          <div class="pricing-card-actions">
+            <button class="freetrail1_btn">Start Free Trial</button>
+            <button class="plan_btn">Choose Plan</button>
           </div>
         </div>
-        <div class="card2">
-          <div class="textcontainer6">
-            <p>Premium Plan</p>
-            <p>
+        <div class="pricing-card">
+          <div class="pricing-card-content">
+            <p class="pricing-card-title heading">Premium Plan</p>
+            <p class="pricing-card-description text1">
               Access to a widest selection of movies and shows, including all
               new releases and Offline Viewing
             </p>
           </div>
-          <div class="textcontainer7">
-            <p>$14.99</p>
-            <p>/month</p>
+          <div class="pricing-card-price">
+            <p class="price heading">$14.99<span class="text1">/month</span></p>
           </div>
-          <div class="buttonscontainer4">
-            <button>Start Free Trial</button>
-            <button>Choose Plan</button>
+          <div class="pricing-card-actions">
+            <button class="freetrail1_btn">Start Free Trial</button>
+            <button class="plan_btn">Choose Plan</button>
           </div>
         </div>
       </div>
     </div>
+    <div class="cta">
+      <div class="cta-posters">
+        <img src="./images/Money Heist Korea.png" alt="movie_poster" />
+        <img src="./images/Stranger things.png" alt="movie_poster" />
+        <img src="./images/1899.png" alt="movie_poster" />
+        <img src="./images/the Sandman.png" alt="movie_poster" />
+        <img src="./images/Wednesday.png" alt="movie_poster" />
+        <img src="./images/GLOW.png" alt="movie_poster" />
+        <img src="./images/Shadow and Bone.png" alt="movie_poster" />
+        <img src="./images/YOU.png" alt="movie_poster" />
+        <img src="./images/Netflix.png" alt="movie_poster" />
+        <img src="./images/Jupiters legacy.png" alt="movie_poster" />
+        <img src="./images/did you try.png" alt="movie_poster" />
+        <img src="./images/the blind.png" alt="movie_poster" />
+        <img src="./images/daredevil.png" alt="movie_poster" />
+        <img src="./images/GHOUL.png" alt="movie_poster" />
+        <img src="./images/Lock and key.png" alt="movie_poster" />
+        <img src="./images/the gray man.png" alt="movie_poster" />
+        <img src="./images/avengers end game.png" alt="movie_poster" />
+        <img src="./images/THOR Love and thunder.png" alt="movie_poster" />
+        <img src="./images/balck panther.png" alt="movie_poster" />
+        <img src="./images/Moonlight.png" alt="movie_poster" />
+        <img src="./images/the Batman.png" alt="movie_poster" />
+        <img src="./images/Airlift.png" alt="movie_poster" />
+        <img src="./images/seven.png" alt="movie_poster" />
+        <img src="./images/ant-man.png" alt="movie_poster" />
+        <img src="./images/Grimspy.png" alt="movie_poster" />
+        <img src="./images/Queen.png" alt="movie_poster" />
+        <img src="./images/the deer hunter.png" alt="movie_poster" />
+        <img src="./images/captain marvel.png" alt="movie_poster" />
+        <img
+          src="./images/Harry potter and the sorcerer's stone.png"
+          alt="movie_poster"
+        />
+        <img
+          src="./images/captain amerca the first avenger.png"
+          alt="movie_poster"
+        />
+        <img src="./images/wanda vision.png" alt="movie_poster" />
+        <img src="./images/Joy.png" alt="movie_poster" />
+        <img src="./images/DORA.png" alt="movie_poster" />
+        <img src="./images/Jai Ho Rambo.png" alt="movie_poster" />
+        <img src="./images/GOLD.png" alt="movie_poster" />
+        <img src="./images/Avengers age of ultron.png" alt="movie_poster" />
+      </div>
+      <div class="cta-content">
+        <p class="cta-title heading">Start your free trial today!</p>
+        <p class="cta-description text1">
+          This is a clear and concise call to action that encourages users to
+          sign up for a free trial of StreamVibe.
+        </p>
+      </div>
+      <button class="freetrail_btn text1">Start a Free Trail</button>
+    </div>
+    <footer>
+      <div class="footer-top">
+        <div class="footer-column">
+          <p class="footer-column-title heading">Home</p>
+          <div class="footer-colums-links">
+            <a class="text1" href="">Categories</a>
+            <a class="text1" href="">Devices</a>
+            <a class="text1" href="">Pricing</a>
+            <a class="text1" href="">FAQ</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title heading">Movies</p>
+          <div class="footer-colums-links">
+            <a class="text1" href="./pages/movies_shows.html">Gernes</a>
+            <a class="text1" href="./pages/movies_shows.html">Trending</a>
+            <a class="text1" href="./pages/movies_shows.html">New Release</a>
+            <a class="text1" href="./pages/movies_shows.html">Popular</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title heading">Shows</p>
+          <div class="footer-colums-links">
+            <a class="text1" href="./pages/movies_shows.html">Gernes</a>
+            <a class="text1" href="./pages/movies_shows.html">Trending</a>
+            <a class="text1" href="./pages/movies_shows.html">New Release</a>
+            <a class="text1" href="./pages/movies_shows.html">Popular</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title heading">Support</p>
+          <div class="footer-colums-links">
+            <a class="text1" href="./pages/support.html">Contact Us</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title heading">Subscription</p>
+          <div class="footer-colums-links">
+            <a class="text1" href="./pages/subscriptions.html">Plans</a>
+            <a class="text1" href="./pages/subscriptions.html">Features</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title heading">Connect With Us</p>
+          <div class="footer-social">
+            <button class="footer-social-btn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-facebook"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"
+                />
+              </svg>
+            </button>
+            <button class="footer-social-btn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-twitter"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"
+                />
+              </svg>
+            </button>
+            <button class="footer-social-btn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-linkedin"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright text1">
+          @2023 streamvib, All Rights Reserved
+        </p>
+        <div class="footer-legal">
+          <a class="footer-legal-link text1" href="">Terms of Use</a> |
+          <a class="footer-legal-link text1" href="">Privacy Policy</a> |
+          <a class="footer-legal-link text1" href="">Cookie Policy</a>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./JS/script.js"></script>
   </body>
 </html>
